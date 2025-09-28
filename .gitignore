@@ -1,0 +1,36 @@
+# Haskell compiled object files
+*.o
+*.hi
+*.dyn_o
+*.dyn_hi
+
+# GHC intermediate files
+*.hcr
+
+# GHCi history
+.ghci_history
+.ghci
+
+# Stack build directories
+.stack-work/
+
+# Cabal build directories
+dist/
+dist-newstyle/
+
+# Executables
+*.exe
+*.out
+*.app
+*.so
+*.dll
+*.dylib
+*/mini
+
+# Nix
+result/
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
